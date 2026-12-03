@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Resume Analyzer & Skill Gap Finder</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>📄 Resume Analyzer & Skill Gap Finder</h1><p>Find out which skills your dream internship wants that your resume doesn't show yet. Your resume never leaves your browser.</p></header>
+<main>
+<div id="error" class="error" hidden></div>
+<div class="card">
+  <div class="grid">
+    <div><label>1. Upload resume (PDF)</label><input type="file" id="pdf" accept=".pdf">
+      <p style="color:var(--muted);margin:8px 0">…or paste the text:</p>
+      <textarea id="resume" placeholder="Paste resume text here"></textarea></div>
+    <div><label>2. Paste the job description</label><textarea id="jd" style="min-height:260px" placeholder="Paste the internship / job description here"></textarea></div>
+  </div>
+  <p><button id="go">Analyze my resume 🚀</button></p>
+</div>
+<div id="results"></div>
+</main>
+<footer>Built with HTML · JavaScript · pdf.js (Python Flask version in the repo)</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="app.js"></script>
+</body></html>

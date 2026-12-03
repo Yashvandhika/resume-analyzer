@@ -1,0 +1,663 @@
+[
+ {
+  "name": "Python",
+  "aliases": [
+   "python"
+  ],
+  "category": "Programming",
+  "url": "https://www.freecodecamp.org/learn/scientific-computing-with-python/"
+ },
+ {
+  "name": "Java",
+  "aliases": [
+   "java"
+  ],
+  "category": "Programming",
+  "url": "https://www.youtube.com/results?search_query=Java+tutorial+for+beginners"
+ },
+ {
+  "name": "JavaScript",
+  "aliases": [
+   "javascript",
+   "js",
+   "es6"
+  ],
+  "category": "Programming",
+  "url": "https://javascript.info/"
+ },
+ {
+  "name": "TypeScript",
+  "aliases": [
+   "typescript"
+  ],
+  "category": "Programming",
+  "url": "https://www.typescriptlang.org/docs/handbook/intro.html"
+ },
+ {
+  "name": "C",
+  "aliases": [
+   "c language",
+   "c programming"
+  ],
+  "category": "Programming",
+  "url": "https://www.youtube.com/results?search_query=C+tutorial+for+beginners"
+ },
+ {
+  "name": "C++",
+  "aliases": [
+   "c++",
+   "cpp"
+  ],
+  "category": "Programming",
+  "url": "https://www.youtube.com/results?search_query=C%2B%2B+tutorial+for+beginners"
+ },
+ {
+  "name": "C#",
+  "aliases": [
+   "c#",
+   "csharp"
+  ],
+  "category": "Programming",
+  "url": "https://www.youtube.com/results?search_query=C%23+tutorial+for+beginners"
+ },
+ {
+  "name": "Go",
+  "aliases": [
+   "golang"
+  ],
+  "category": "Programming",
+  "url": "https://www.youtube.com/results?search_query=Go+tutorial+for+beginners"
+ },
+ {
+  "name": "Rust",
+  "aliases": [
+   "rust"
+  ],
+  "category": "Programming",
+  "url": "https://www.youtube.com/results?search_query=Rust+tutorial+for+beginners"
+ },
+ {
+  "name": "R",
+  "aliases": [
+   "r programming",
+   "r language"
+  ],
+  "category": "Programming",
+  "url": "https://www.youtube.com/results?search_query=R+tutorial+for+beginners"
+ },
+ {
+  "name": "Kotlin",
+  "aliases": [
+   "kotlin"
+  ],
+  "category": "Programming",
+  "url": "https://www.youtube.com/results?search_query=Kotlin+tutorial+for+beginners"
+ },
+ {
+  "name": "Swift",
+  "aliases": [
+   "swift"
+  ],
+  "category": "Programming",
+  "url": "https://www.youtube.com/results?search_query=Swift+tutorial+for+beginners"
+ },
+ {
+  "name": "PHP",
+  "aliases": [
+   "php"
+  ],
+  "category": "Programming",
+  "url": "https://www.youtube.com/results?search_query=PHP+tutorial+for+beginners"
+ },
+ {
+  "name": "HTML",
+  "aliases": [
+   "html",
+   "html5"
+  ],
+  "category": "Web",
+  "url": "https://developer.mozilla.org/en-US/docs/Learn/HTML"
+ },
+ {
+  "name": "CSS",
+  "aliases": [
+   "css",
+   "css3"
+  ],
+  "category": "Web",
+  "url": "https://developer.mozilla.org/en-US/docs/Learn/CSS"
+ },
+ {
+  "name": "React",
+  "aliases": [
+   "react",
+   "reactjs",
+   "react.js"
+  ],
+  "category": "Web",
+  "url": "https://react.dev/learn"
+ },
+ {
+  "name": "Angular",
+  "aliases": [
+   "angular"
+  ],
+  "category": "Web",
+  "url": "https://www.youtube.com/results?search_query=Angular+tutorial+for+beginners"
+ },
+ {
+  "name": "Vue",
+  "aliases": [
+   "vue",
+   "vuejs",
+   "vue.js"
+  ],
+  "category": "Web",
+  "url": "https://www.youtube.com/results?search_query=Vue+tutorial+for+beginners"
+ },
+ {
+  "name": "Node.js",
+  "aliases": [
+   "node.js",
+   "nodejs",
+   "node"
+  ],
+  "category": "Web",
+  "url": "https://nodejs.org/en/learn"
+ },
+ {
+  "name": "Express",
+  "aliases": [
+   "express",
+   "express.js"
+  ],
+  "category": "Web",
+  "url": "https://www.youtube.com/results?search_query=Express+tutorial+for+beginners"
+ },
+ {
+  "name": "Flask",
+  "aliases": [
+   "flask"
+  ],
+  "category": "Web",
+  "url": "https://flask.palletsprojects.com/en/stable/tutorial/"
+ },
+ {
+  "name": "Django",
+  "aliases": [
+   "django"
+  ],
+  "category": "Web",
+  "url": "https://docs.djangoproject.com/en/stable/intro/tutorial01/"
+ },
+ {
+  "name": "FastAPI",
+  "aliases": [
+   "fastapi"
+  ],
+  "category": "Web",
+  "url": "https://www.youtube.com/results?search_query=FastAPI+tutorial+for+beginners"
+ },
+ {
+  "name": "Spring Boot",
+  "aliases": [
+   "spring boot",
+   "spring"
+  ],
+  "category": "Web",
+  "url": "https://www.youtube.com/results?search_query=Spring+Boot+tutorial+for+beginners"
+ },
+ {
+  "name": "REST API",
+  "aliases": [
+   "rest",
+   "rest api",
+   "restful",
+   "restful api"
+  ],
+  "category": "Web",
+  "url": "https://www.youtube.com/results?search_query=REST+API+tutorial+for+beginners"
+ },
+ {
+  "name": "GraphQL",
+  "aliases": [
+   "graphql"
+  ],
+  "category": "Web",
+  "url": "https://www.youtube.com/results?search_query=GraphQL+tutorial+for+beginners"
+ },
+ {
+  "name": "Tailwind CSS",
+  "aliases": [
+   "tailwind"
+  ],
+  "category": "Web",
+  "url": "https://www.youtube.com/results?search_query=Tailwind+CSS+tutorial+for+beginners"
+ },
+ {
+  "name": "Bootstrap",
+  "aliases": [
+   "bootstrap"
+  ],
+  "category": "Web",
+  "url": "https://www.youtube.com/results?search_query=Bootstrap+tutorial+for+beginners"
+ },
+ {
+  "name": "SQL",
+  "aliases": [
+   "sql"
+  ],
+  "category": "Data",
+  "url": "https://www.w3schools.com/sql/"
+ },
+ {
+  "name": "MySQL",
+  "aliases": [
+   "mysql"
+  ],
+  "category": "Data",
+  "url": "https://www.youtube.com/results?search_query=MySQL+tutorial+for+beginners"
+ },
+ {
+  "name": "PostgreSQL",
+  "aliases": [
+   "postgresql",
+   "postgres"
+  ],
+  "category": "Data",
+  "url": "https://www.youtube.com/results?search_query=PostgreSQL+tutorial+for+beginners"
+ },
+ {
+  "name": "MongoDB",
+  "aliases": [
+   "mongodb",
+   "mongo"
+  ],
+  "category": "Data",
+  "url": "https://www.youtube.com/results?search_query=MongoDB+tutorial+for+beginners"
+ },
+ {
+  "name": "Redis",
+  "aliases": [
+   "redis"
+  ],
+  "category": "Data",
+  "url": "https://www.youtube.com/results?search_query=Redis+tutorial+for+beginners"
+ },
+ {
+  "name": "Pandas",
+  "aliases": [
+   "pandas"
+  ],
+  "category": "Data",
+  "url": "https://pandas.pydata.org/docs/user_guide/10min.html"
+ },
+ {
+  "name": "NumPy",
+  "aliases": [
+   "numpy"
+  ],
+  "category": "Data",
+  "url": "https://www.youtube.com/results?search_query=NumPy+tutorial+for+beginners"
+ },
+ {
+  "name": "Matplotlib",
+  "aliases": [
+   "matplotlib"
+  ],
+  "category": "Data",
+  "url": "https://www.youtube.com/results?search_query=Matplotlib+tutorial+for+beginners"
+ },
+ {
+  "name": "Tableau",
+  "aliases": [
+   "tableau"
+  ],
+  "category": "Data",
+  "url": "https://www.youtube.com/results?search_query=Tableau+tutorial+for+beginners"
+ },
+ {
+  "name": "Power BI",
+  "aliases": [
+   "power bi",
+   "powerbi"
+  ],
+  "category": "Data",
+  "url": "https://www.youtube.com/results?search_query=Power+BI+tutorial+for+beginners"
+ },
+ {
+  "name": "Excel",
+  "aliases": [
+   "excel",
+   "ms excel"
+  ],
+  "category": "Data",
+  "url": "https://www.youtube.com/results?search_query=Excel+tutorial+for+beginners"
+ },
+ {
+  "name": "Data Analysis",
+  "aliases": [
+   "data analysis",
+   "data analytics"
+  ],
+  "category": "Data",
+  "url": "https://www.youtube.com/results?search_query=Data+Analysis+tutorial+for+beginners"
+ },
+ {
+  "name": "Data Visualization",
+  "aliases": [
+   "data visualization",
+   "data visualisation"
+  ],
+  "category": "Data",
+  "url": "https://www.youtube.com/results?search_query=Data+Visualization+tutorial+for+beginners"
+ },
+ {
+  "name": "Statistics",
+  "aliases": [
+   "statistics",
+   "statistical"
+  ],
+  "category": "Data",
+  "url": "https://www.youtube.com/results?search_query=Statistics+tutorial+for+beginners"
+ },
+ {
+  "name": "Machine Learning",
+  "aliases": [
+   "machine learning",
+   "ml"
+  ],
+  "category": "AI",
+  "url": "https://www.coursera.org/specializations/machine-learning-introduction"
+ },
+ {
+  "name": "Deep Learning",
+  "aliases": [
+   "deep learning"
+  ],
+  "category": "AI",
+  "url": "https://www.youtube.com/results?search_query=Deep+Learning+tutorial+for+beginners"
+ },
+ {
+  "name": "NLP",
+  "aliases": [
+   "nlp",
+   "natural language processing"
+  ],
+  "category": "AI",
+  "url": "https://www.youtube.com/results?search_query=NLP+tutorial+for+beginners"
+ },
+ {
+  "name": "TensorFlow",
+  "aliases": [
+   "tensorflow"
+  ],
+  "category": "AI",
+  "url": "https://www.youtube.com/results?search_query=TensorFlow+tutorial+for+beginners"
+ },
+ {
+  "name": "PyTorch",
+  "aliases": [
+   "pytorch"
+  ],
+  "category": "AI",
+  "url": "https://www.youtube.com/results?search_query=PyTorch+tutorial+for+beginners"
+ },
+ {
+  "name": "Scikit-learn",
+  "aliases": [
+   "scikit-learn",
+   "sklearn",
+   "scikit learn"
+  ],
+  "category": "AI",
+  "url": "https://www.youtube.com/results?search_query=Scikit-learn+tutorial+for+beginners"
+ },
+ {
+  "name": "Computer Vision",
+  "aliases": [
+   "computer vision",
+   "opencv"
+  ],
+  "category": "AI",
+  "url": "https://www.youtube.com/results?search_query=Computer+Vision+tutorial+for+beginners"
+ },
+ {
+  "name": "Git",
+  "aliases": [
+   "git"
+  ],
+  "category": "Tools",
+  "url": "https://git-scm.com/book/en/v2"
+ },
+ {
+  "name": "GitHub",
+  "aliases": [
+   "github"
+  ],
+  "category": "Tools",
+  "url": "https://www.youtube.com/results?search_query=GitHub+tutorial+for+beginners"
+ },
+ {
+  "name": "Docker",
+  "aliases": [
+   "docker"
+  ],
+  "category": "Tools",
+  "url": "https://docs.docker.com/get-started/"
+ },
+ {
+  "name": "Kubernetes",
+  "aliases": [
+   "kubernetes",
+   "k8s"
+  ],
+  "category": "Tools",
+  "url": "https://kubernetes.io/docs/tutorials/kubernetes-basics/"
+ },
+ {
+  "name": "Linux",
+  "aliases": [
+   "linux",
+   "unix"
+  ],
+  "category": "Tools",
+  "url": "https://linuxjourney.com/"
+ },
+ {
+  "name": "CI/CD",
+  "aliases": [
+   "ci/cd",
+   "cicd",
+   "continuous integration"
+  ],
+  "category": "Tools",
+  "url": "https://www.youtube.com/results?search_query=CI%2FCD+tutorial+for+beginners"
+ },
+ {
+  "name": "Jira",
+  "aliases": [
+   "jira"
+  ],
+  "category": "Tools",
+  "url": "https://www.youtube.com/results?search_query=Jira+tutorial+for+beginners"
+ },
+ {
+  "name": "Postman",
+  "aliases": [
+   "postman"
+  ],
+  "category": "Tools",
+  "url": "https://www.youtube.com/results?search_query=Postman+tutorial+for+beginners"
+ },
+ {
+  "name": "AWS",
+  "aliases": [
+   "aws",
+   "amazon web services"
+  ],
+  "category": "Cloud",
+  "url": "https://www.youtube.com/results?search_query=AWS+tutorial+for+beginners"
+ },
+ {
+  "name": "Azure",
+  "aliases": [
+   "azure"
+  ],
+  "category": "Cloud",
+  "url": "https://www.youtube.com/results?search_query=Azure+tutorial+for+beginners"
+ },
+ {
+  "name": "GCP",
+  "aliases": [
+   "gcp",
+   "google cloud"
+  ],
+  "category": "Cloud",
+  "url": "https://www.youtube.com/results?search_query=GCP+tutorial+for+beginners"
+ },
+ {
+  "name": "Data Structures",
+  "aliases": [
+   "data structures",
+   "dsa"
+  ],
+  "category": "CS Basics",
+  "url": "https://www.geeksforgeeks.org/data-structures/"
+ },
+ {
+  "name": "Algorithms",
+  "aliases": [
+   "algorithms"
+  ],
+  "category": "CS Basics",
+  "url": "https://www.geeksforgeeks.org/fundamentals-of-algorithms/"
+ },
+ {
+  "name": "OOP",
+  "aliases": [
+   "oop",
+   "object oriented",
+   "object-oriented"
+  ],
+  "category": "CS Basics",
+  "url": "https://www.youtube.com/results?search_query=OOP+tutorial+for+beginners"
+ },
+ {
+  "name": "Operating Systems",
+  "aliases": [
+   "operating systems"
+  ],
+  "category": "CS Basics",
+  "url": "https://www.youtube.com/results?search_query=Operating+Systems+tutorial+for+beginners"
+ },
+ {
+  "name": "Computer Networks",
+  "aliases": [
+   "computer networks",
+   "networking"
+  ],
+  "category": "CS Basics",
+  "url": "https://www.youtube.com/results?search_query=Computer+Networks+tutorial+for+beginners"
+ },
+ {
+  "name": "DBMS",
+  "aliases": [
+   "dbms",
+   "database management"
+  ],
+  "category": "CS Basics",
+  "url": "https://www.youtube.com/results?search_query=DBMS+tutorial+for+beginners"
+ },
+ {
+  "name": "System Design",
+  "aliases": [
+   "system design"
+  ],
+  "category": "CS Basics",
+  "url": "https://www.youtube.com/results?search_query=System+Design+tutorial+for+beginners"
+ },
+ {
+  "name": "Agile",
+  "aliases": [
+   "agile",
+   "scrum"
+  ],
+  "category": "Soft Skills",
+  "url": "https://www.youtube.com/results?search_query=Agile+tutorial+for+beginners"
+ },
+ {
+  "name": "Communication",
+  "aliases": [
+   "communication"
+  ],
+  "category": "Soft Skills",
+  "url": "https://www.youtube.com/results?search_query=Communication+tutorial+for+beginners"
+ },
+ {
+  "name": "Teamwork",
+  "aliases": [
+   "teamwork",
+   "team player",
+   "collaboration"
+  ],
+  "category": "Soft Skills",
+  "url": "https://www.youtube.com/results?search_query=Teamwork+tutorial+for+beginners"
+ },
+ {
+  "name": "Problem Solving",
+  "aliases": [
+   "problem solving",
+   "problem-solving"
+  ],
+  "category": "Soft Skills",
+  "url": "https://www.youtube.com/results?search_query=Problem+Solving+tutorial+for+beginners"
+ },
+ {
+  "name": "Leadership",
+  "aliases": [
+   "leadership"
+  ],
+  "category": "Soft Skills",
+  "url": "https://www.youtube.com/results?search_query=Leadership+tutorial+for+beginners"
+ },
+ {
+  "name": "Testing",
+  "aliases": [
+   "unit testing",
+   "testing",
+   "pytest",
+   "junit"
+  ],
+  "category": "Tools",
+  "url": "https://www.youtube.com/results?search_query=Testing+tutorial+for+beginners"
+ },
+ {
+  "name": "Cybersecurity",
+  "aliases": [
+   "cybersecurity",
+   "cyber security",
+   "security"
+  ],
+  "category": "Tools",
+  "url": "https://www.youtube.com/results?search_query=Cybersecurity+tutorial+for+beginners"
+ },
+ {
+  "name": "Figma",
+  "aliases": [
+   "figma"
+  ],
+  "category": "Design",
+  "url": "https://www.youtube.com/results?search_query=Figma+tutorial+for+beginners"
+ },
+ {
+  "name": "UI/UX",
+  "aliases": [
+   "ui/ux",
+   "ux",
+   "user experience"
+  ],
+  "category": "Design",
+  "url": "https://www.youtube.com/results?search_query=UI%2FUX+tutorial+for+beginners"
+ }
+]

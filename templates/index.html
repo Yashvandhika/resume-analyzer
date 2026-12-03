@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Resume Analyzer & Skill Gap Finder</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head>
+<body>
+<header><h1>📄 Resume Analyzer & Skill Gap Finder</h1><p>Find out which skills your dream internship wants that your resume doesn't show yet.</p></header>
+<main>
+{% if error %}<div class="error">{{ error }}</div>{% endif %}
+<form class="card" method="post" enctype="multipart/form-data">
+  <div class="grid">
+    <div><label>1. Upload resume (PDF)</label><input type="file" name="resume_pdf" accept=".pdf">
+      <p style="color:var(--muted);margin:8px 0">…or paste the text:</p>
+      <textarea name="resume_text" placeholder="Paste resume text here"></textarea></div>
+    <div><label>2. Paste the job description</label><textarea name="jd" style="min-height:260px" placeholder="Paste the internship / job description here">{{ request.form.get('jd','') }}</textarea></div>
+  </div>
+  <p><button type="submit">Analyze my resume 🚀</button></p>
+</form>
+{% if result %}
+<div class="card"><div class="score">{{ result.score }}%</div>
+  <div class="bar"><div style="width:{{ result.score }}%"></div></div>
+  <p>You match {{ result.matched|length }} of {{ result.jd_skill_count }} skills found in the job description.
+  Overall text similarity: <b>{{ result.similarity }}%</b></p></div>
+<div class="card"><h3>✅ Matching skills</h3>
+  {% for s in result.matched %}<span class="chip ok">{{ s }}</span>{% else %}<p>None found yet.</p>{% endfor %}</div>
+<div class="card"><h3>❌ Missing skills & how to learn them</h3>
+  {% for m in result.missing %}<div class="res"><div><b>{{ m.name }}</b><br><small>{{ m.category }}</small></div><a href="{{ m.url }}" target="_blank" rel="noopener">Learn it →</a></div>
+  {% else %}<p>🎉 Nothing missing. You match everything!</p>{% endfor %}</div>
+{% if result.extra %}<div class="card"><h3>➕ Bonus skills you have</h3>{% for s in result.extra %}<span class="chip extra">{{ s }}</span>{% endfor %}</div>{% endif %}
+{% endif %}
+</main><footer>Built with Python, Flask, scikit-learn & pypdf</footer>
+</body></html>
